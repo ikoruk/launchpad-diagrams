@@ -11,6 +11,7 @@ Or open the diagrams directly:
 - [Operational Architecture](diagrams/launchpad-ops-architecture.html)
 - [Service Boundaries](diagrams/launchpad-services-boundaries.html)
 - [Build System Architecture](diagrams/launchpad-build-system.html)
+- [Git Repository Permissions](diagrams/launchpad-git-permissions.html)
 
 ## Diagram Features
 
@@ -41,6 +42,7 @@ The JSON source files for each diagram are stored in `.archify/` directories:
 - `.archify/architecture-launchpad-ops-20261206-144000/launchpad-ops-architecture.json`
 - `.archify/launchpad-services-deps-20261206-150000/services-dependencies.json`
 - `.archify/launchpad-build-system-20261206-151500/build-system.json`
+- `.archify/launchpad-git-permissions-20261207-150000/git-permissions.json`
 
 ## Architecture Overview
 
